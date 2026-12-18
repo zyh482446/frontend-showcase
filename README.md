@@ -1,6 +1,6 @@
 # Frontend Showcase · 3D Interactive & Multi-Stack Monorepo
 
-> **在线交互展台（GitHub Pages）**：https://qlheric.github.io/frontend-showcase/  
+> **在线交互展台（GitHub Pages）**：https://zyh482446.github.io/frontend-showcase/  
 > 一个 pnpm Monorepo 下的三套生产级前端工程（**Vue 3.5 + React 19 / TS 7 + Nuxt 4 SSR**），共享 **294 枚 DTCG 2025.10 设计令牌**与 **19 个 Reka UI 无障碍组件**，并为每个模块打造独立视觉性格与实时 3D 交互舞台（Three.js WebGL + Canvas2D 3D 无缝回退）。
 
 | 模块 | 目录 | 技术栈 | 3D 交互与核心工程亮点 |

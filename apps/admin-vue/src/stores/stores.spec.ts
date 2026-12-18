@@ -76,7 +76,7 @@ describe('session store', () => {
   it('defaults to admin and derives permissions from the shared matrix', () => {
     const session = useSessionStore();
     expect(session.role).toBe('admin');
-    expect(session.user.name).toBe('Lihang Qin');
+    expect(session.user.name).toBe('Yuhang Zhu');
     expect(session.can('approvals.override')).toBe(true);
     expect(session.canAll(['settings.manage', 'approvals.reject'])).toBe(true);
   });

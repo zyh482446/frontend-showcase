@@ -65,7 +65,7 @@ export interface RoleUser {
 }
 
 export const ROLE_USERS: Record<Role, RoleUser> = {
-  admin: { name: 'Lihang Qin', email: 'qlheric@ops.showcase', initials: 'LQ', role: 'admin' },
+  admin: { name: 'Yuhang Zhu', email: 'zyh482446@ops.showcase', initials: 'YZ', role: 'admin' },
   operator: { name: 'Mia Zhou', email: 'mia.zhou@ops.showcase', initials: 'MZ', role: 'operator' },
   auditor: { name: 'Noah Lin', email: 'noah.lin@ops.showcase', initials: 'NL', role: 'auditor' },
 };
